@@ -9,7 +9,6 @@ A professional desktop based Trucking Management System developed using C# Windo
 | Details                  | Information                     |
 | ------------------------ | ------------------------------- |
 | 👨‍💻 Developer          | Raja Ali Shahid                 |
-| 🆔 SAP ID                | 63158                           |
 | 🎓 Department            | BS Cyber Security               |
 | 📚 Semester              | 4th Semester                    |
 | 🏫 University            | Riphah International University |
@@ -173,7 +172,7 @@ The documentation includes:
 Clone the repository:
 
 ```bash id="rd1"
-git clone https://github.com/Ali4156/Trucking-Management-System.git
+git clone https://github.com/rajaalishahid/Trucking-Management-System-DBMS.git
 ```
 
 ## Step 2
